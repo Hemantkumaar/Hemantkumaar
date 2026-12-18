@@ -1,4 +1,4 @@
-### Hi, I'm Hemant 👋
+### Hi, I'm Hemant 
 
 Backend and infrastructure engineer, finishing an **M.S. in Data Science at Seattle University** (May 2027).
 Previously spent 15 months keeping **Sony Interactive Entertainment's Ceph storage clusters** healthy at KGiSL Technologies.
