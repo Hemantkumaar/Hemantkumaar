@@ -3,6 +3,8 @@
 Backend and infrastructure engineer, finishing an **M.S. in Data Science at Seattle University** (May 2027).
 Previously spent 15 months keeping **Sony Interactive Entertainment's Ceph storage clusters** healthy at KGiSL Technologies.
 
+🌐 **Portfolio:** [hemantkumaar.github.io](https://hemantkumaar.github.io): try crashing a node in my live Raft cluster demo.
+
 **What I build:** distributed systems and backend services in Java, and data pipelines and ML models in Python.
 
 #### Featured projects
@@ -13,4 +15,4 @@ Previously spent 15 months keeping **Sony Interactive Entertainment's Ceph stora
 #### Tools
 Java · Python · SQL · Spring Boot · gRPC · AWS · Docker · Ansible · Ceph · Grafana · scikit-learn · XGBoost
 
-📫 [LinkedIn](https://www.linkedin.com/in/hemant-kumaar) · hemantaruljothi@gmail.com · Seattle, WA
+📫 [Portfolio](https://hemantkumaar.github.io) · [LinkedIn](https://www.linkedin.com/in/hemant-kumaar) · hemantaruljothi@gmail.com · Seattle, WA
